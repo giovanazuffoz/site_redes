@@ -1,0 +1,636 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #101613;
+    color: #e8eee9;
+    font-family: 'DM Sans', sans-serif;
+}
+
+header {
+    width: 100%;
+    padding: 25px 8%;
+    background-color: #101613;
+    border-bottom: 1px solid #29352e;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 55px;
+}
+
+nav a {
+    color: #c2ccce;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+
+.celularNav {
+    display: none;
+}
+
+main {
+    width: 100%;
+}
+
+.inicio {
+    min-height: 570px;
+    padding: 90px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.inicioTexto {
+    max-width: 540px;
+    
+}
+
+.subtitulo {
+    color: #83cfd9;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+}
+
+h1, h2 {
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+.inicio h1 {
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.12;
+    margin-bottom: 25px;
+}
+
+.inicio h1 span {
+    color: #83cfd9;
+}
+
+.inicioTexto > p:not(.subtitulo) {
+    color: #a6b0b3;
+    line-height: 1.8;
+    font-size: 15px;
+    margin-bottom: 35px;
+}
+
+
+
+.inicioImagem {
+    width: 45%;
+    position: relative;
+}
+
+.inicioImagem img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 4px;
+    opacity: 0.85;
+}
+
+.introducao {
+    padding: 85px 15%;
+    text-align: center;
+    background-color: #182221;
+}
+
+.introducao h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.introducao > p:last-child {
+    max-width: 720px;
+    margin: auto;
+    color: #a6b0b3;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.tipos {
+    padding: 100px 10%;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.tipoCard {
+    width: 50%;
+    background-color: #182221;
+    border: 1px solid #293538;
+    transition: 0.3s;
+    border-radius: 12px;
+}
+
+
+.tipoCard img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    object-position: center;
+    opacity: 0.85;
+    border-radius: 12px;
+}
+
+.cardTexto {
+    padding: 30px;
+}
+
+.cardTexto span {
+    font-size: 10px;
+    color: #83cfd9;
+    letter-spacing: 2px;
+}
+
+.cardTexto h2 {
+    font-size: 27px;
+    margin: 15px 0;
+}
+
+.cardTexto p {
+    color: #a6b0b3;
+    line-height: 1.8;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.cardTexto a {
+    color: #83cfd9;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.destaque {
+    padding: 75px 10%;
+    background-color:#242c35;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.destaque h2 {
+    font-size: 32px;
+    max-width: 400px;
+}
+
+.destaque > p {
+    max-width: 430px;
+    color: #c1cdce;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+footer {
+    padding: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #a6b0b3;
+    font-size: 12px;
+}
+
+@media (max-width: 750px) {
+
+    header {
+        padding: 20px 6%;
+    }
+
+    header nav {
+        display: none;
+    }
+
+    .celularNav {
+        display: block;
+    }
+
+    .celularNav summary {
+        cursor: pointer;
+        color: #83cfd9;
+        font-size: 23px;
+        list-style: none;
+    }
+
+    .tituloMobile {
+        font-size: 17px;
+        margin-left: 12px;
+        color: white;
+    }
+
+    .meuNav {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 25px 10px 5px;
+    }
+
+    .meuNav a {
+        color: #c2ccce;
+        text-decoration: none;
+        font-size: 14px;
+    }
+
+    .inicio {
+        padding: 65px 7%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 40px;
+    }
+
+    .inicioImagem {
+        width: 100%;
+    }
+
+    .inicioImagem img {
+        height: auto;
+    }
+
+    .introducao {
+        padding: 65px 8%;
+    }
+
+    .introducao h2 {
+        font-size: 28px;
+    }
+
+    .tipos {
+        padding: 65px 7%;
+        flex-direction: column;
+    }
+
+    .tipoCard {
+        width: 100%;
+    }
+
+    .destaque {
+        padding: 60px 8%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+    }
+
+    .destaque h2 {
+        font-size: 28px;
+    }
+
+    footer {
+        padding: 25px 7%;
+        gap: 15px;
+    }
+
+}
+
+.paginaTopo {
+    padding: 75px 10% 65px;
+    background-color: #182221;
+}
+
+.paginaTopo h1 {
+    font-size: clamp(42px, 6vw, 70px);
+    margin-bottom: 20px;
+}
+
+.paginaTopo h1 span {
+    color: #83cfd9;
+}
+
+.paginaTopo > p:not(.subtitulo) {
+    color: #a6b0b3;
+    max-width: 650px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.paginaTopo img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    opacity: 0.85;
+    border-radius: 4px;
+}
+
+.conteudoPagina {
+    padding: 85px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 70px;
+}
+
+.textoPagina {
+    max-width: 700px;
+}
+
+.textoPagina h2,
+.secaoConteudo h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+.secaoConteudo2 h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.textoPagina p:not(.subtitulo) {
+    color: #a6b0b3;
+    line-height: 1.9;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+.secaoConteudo {
+    padding: 85px 10%;
+}
+
+.secaoConteudo2 {
+    padding: 85px 10%;
+    
+    background-color: #182221;
+    
+}
+
+.secaoConteudo > h2 {
+    margin-bottom: 35px;
+}
+.secaoConteudo2 h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+    background-color: #182221;
+}
+
+.descricaoSecao {
+    color: #a6b0b3;
+    line-height: 1.8;
+    max-width: 650px;
+    margin-top: -15px;
+    margin-bottom: 35px;
+}
+
+.gradeInfo {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.infoCard {
+    padding: 30px;
+    background-color: #182221;
+    border: 1px solid #293538;
+    transition: 0.3s;
+    border-radius: 12px;
+}
+.infoCard2 {
+    padding: 30px;
+    background-color: #101613;
+    border: 1px solid #293538;
+    transition: 0.3s;
+    border-radius: 12px;
+}
+
+
+.infoCard span {
+    color: #83cfd9;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.infoCard h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 22px;
+    margin: 20px 0 12px;
+}
+
+.infoCard p {
+    color: #a6b0b3;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.infoCard2 span {
+    color: #83cfd9;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.infoCard2 h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 22px;
+    margin: 20px 0 12px;
+}
+
+.infoCard2 p {
+    color: #a6b0b3;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.tabelaContainer {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabelaComparacao {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+    text-align: left;
+}
+
+.tabelaComparacao th {
+    background-color:#242c35;
+    color: #83cfd9;
+    padding: 20px;
+    font-size: 13px;
+}
+
+.tabelaComparacao td {
+    padding: 20px;
+    color: #b7c5ba;
+    font-size: 13px;
+    border-bottom: 1px solid #293538;
+}
+
+.conclusaoTexto {
+    max-width: 850px;
+}
+
+.conclusaoTexto p {
+    color: #a6b0b3;
+    font-size: 15px;
+    line-height: 2;
+    margin-bottom: 22px;
+}
+
+.faixaFinal {
+    padding: 75px 10%;
+    background-color:#242c35;
+}
+
+.faixaFinal h2 {
+    font-size: 35px;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+@media (max-width: 750px) {
+
+    .paginaTopo {
+        padding: 55px 7%;
+    }
+
+    .paginaTopo img {
+        height: 240px;
+    }
+
+    .conteudoPagina {
+        padding: 60px 7%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 30px;
+    }
+
+    .secaoConteudo {
+        padding: 60px 7%;
+    }
+
+    .textoPagina h2,
+    .secaoConteudo h2 {
+        font-size: 29px;
+    }
+
+    .gradeInfo {
+        grid-template-columns: 1fr;
+    }
+
+    .faixaFinal {
+        padding: 60px 7%;
+    }
+
+    .faixaFinal h2 {
+        font-size: 28px;
+    }
+}
+
+.comparacao {
+    display: flex;
+    gap: 25px;
+}
+
+.comparacaoCard {
+    flex: 1;
+    padding: 35px;
+    background-color: #101613;
+    border: 1px solid #293538;
+    border-top: 3px solid #83cfd9;
+    transition: 0.3s;
+    border-radius: 12px;
+}
+
+.comparacaoCard.industrial {
+    background-color:#242c35;
+}
+
+.comparacaoCard span {
+    color: #83cfd9;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.comparacaoCard h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 27px;
+    margin: 20px 0;
+}
+
+.comparacaoCard p {
+    color: #a6b0b3;
+    line-height: 1.8;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.comparacaoCard ul {
+    padding-left: 20px;
+    color: #c2ccce;
+}
+
+.comparacaoCard li {
+    padding: 9px 0;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.diferencas {
+    padding: 85px 10%;
+    background-color: #182221;
+}
+
+.diferencas h2 {
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.diferencaItem {
+    display: flex;
+    gap: 30px;
+    padding: 25px 0;
+    border-bottom: 1px solid #293538;
+}
+
+.diferencaItem > span {
+    color: #83cfd9;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.diferencaItem h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    margin-bottom: 10px;
+}
+
+.diferencaItem p {
+    color: #a6b0b3;
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 700px;
+}
+
+@media (max-width: 750px) {
+    .comparacao {
+        flex-direction: column;
+    }
+
+    .comparacaoCard {
+        width: 100%;
+    }
+
+    .diferencas {
+        padding: 60px 7%;
+    }
+
+    .diferencas h2 {
+        font-size: 28px;
+    }
+}
+

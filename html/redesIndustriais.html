@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/2.css">
+    <title>Redes industriais</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="../index.html">Inicial</a>
+            <a href="./redesLocais.html">Redes locais</a>
+            <a href="./redesIndustriais.html">Redes industriais</a>
+            <a href="./conclusao.html">Comparação e conclusão</a>
+        </nav>
+
+        <details class="celularNav">
+            <summary>= <span class="tituloMobile">Redes industriais</span></summary>
+            <div class="meuNav">
+                <a href="../index.html">Inicial</a>
+                <a href="./redesLocais.html">Redes locais</a>
+                <a href="./redesIndustriais.html">Redes industriais</a>
+                <a href="./conclusao.html">Comparação e conclusão</a>
+            </div>
+        </details>
+    </header>
+
+    <main>
+        <section class="paginaTopo">
+            <p class="subtitulo">AUTOMAÇÃO</p>
+            <h1>Redes <span>industriais</span></h1>
+            <p>Como máquinas e equipamentos se comunicam para facilitar o funcionamento das indústrias.</p>
+            <img src="../img/1.png" alt="">
+        </section>
+
+        <section class="conteudoPagina">
+            <div class="textoPagina">
+                <p class="subtitulo">CONCEITO</p>
+                <h2>O que são redes industriais?</h2>
+                <p>As redes industriais são utilizadas para conectar máquinas e equipamentos dentro de fábricas e outros ambientes industriais.</p>
+                <p>Por meio delas, sensores, motores, computadores e controladores conseguem trocar informações e trabalhar em conjunto.</p>
+                <p>Isso ajuda a acompanhar o funcionamento das máquinas, controlar processos e realizar tarefas de forma automática, sem precisar de alguém controlando cada etapa manualmente.</p>
+            </div>
+
+           
+        </section>
+
+        <section class="secaoConteudo2">
+            <p class="subtitulo">ARQUITETURA</p>
+            <h2>Quais equipamentos fazem parte?</h2>
+
+            <div class="gradeInfo">
+                <article class="infoCard2">
+                    <span>01</span>
+                    <h3>Sensores</h3>
+                    <p>Identificam informações do ambiente ou da máquina, como temperatura, pressão e nível de líquidos.</p>
+                </article>
+
+                <article class="infoCard2">
+                    <span>02</span>
+                    <h3>CLPs</h3>
+                    <p>Recebem os dados dos sensores e controlam o que as máquinas devem fazer de acordo com a programação.</p>
+                </article>
+
+                <article class="infoCard2">
+                    <span>03</span>
+                    <h3>Atuadores</h3>
+                    <p>Realizam as ações determinadas pelo sistema, como ligar motores, abrir válvulas e acionar bombas.</p>
+                </article>
+
+                <article class="infoCard2">
+                    <span>04</span>
+                    <h3>Supervisórios</h3>
+                    <p>Mostram informações sobre o processo, permitindo acompanhar as máquinas e verificar possíveis problemas.</p>
+                </article>
+            </div>
+        </section>
+
+
+        
+<section class="secaoConteudo">
+    <p class="subtitulo">PROTOCOLOS</p>
+    <h2>Principais tecnologias</h2>
+    <p class="descricaoSecao">Existem vários protocolos utilizados na comunicação industrial. Cada um possui características próprias e é escolhido de acordo com os equipamentos e o tipo de processo que precisa controlar.</p>
+
+    <div class="gradeInfo">
+        <article class="infoCard">
+            <span>01</span>
+            <h3>PROFINET, EtherNet/IP e Modbus RTU</h3>
+
+            <p><strong>PROFINET:</strong> utiliza a tecnologia Ethernet para conectar CLPs, sensores, motores e outros equipamentos. É bastante utilizado em sistemas que precisam de comunicação rápida e controle em tempo real.</p><br>
+
+            <p><strong>EtherNet/IP:</strong> também utiliza Ethernet, permitindo que diferentes equipamentos troquem informações. É comum em sistemas de automação, máquinas e linhas de produção.</p><br>
+
+            <p><strong>Modbus RTU:</strong> utiliza comunicação serial, geralmente por cabos RS-485. É um protocolo mais simples, usado para trocar dados entre controladores, sensores, medidores e outros dispositivos.</p>
+        </article>
+
+        <article class="infoCard">
+            <span>02</span>
+            <h3>PROFIBUS, HART e WirelessHART</h3>
+
+            <p><strong>PROFIBUS DP:</strong> é utilizado principalmente para conectar CLPs a equipamentos como motores, sensores e módulos de entrada e saída. Permite uma comunicação rápida entre os dispositivos.</p><br>
+
+            <p><strong>PROFIBUS PA:</strong> é mais utilizado em processos industriais, como indústrias químicas e de petróleo. Permite conectar instrumentos de medição, como sensores de pressão, temperatura e vazão.</p><br>
+
+            <p><strong>HART:</strong> permite transmitir informações digitais junto com o sinal analógico de 4 a 20 mA. Assim, além da medição, também é possível receber dados sobre o funcionamento dos instrumentos.</p><br>
+
+            <p><strong>WirelessHART:</strong> funciona de maneira semelhante ao HART, mas utiliza comunicação sem fio. Isso facilita a instalação de instrumentos em locais onde passar cabos seria mais complicado.</p>
+        </article>
+
+        <article class="infoCard">
+            <span>03</span>
+            <h3>Foundation Fieldbus, AS-i e IO-Link</h3>
+
+            <p><strong>Foundation Fieldbus H1:</strong> é utilizado para conectar instrumentos de campo, como transmissores e válvulas. Permite a troca de informações e pode fornecer energia aos equipamentos pelo próprio cabo.</p><br>
+
+            <p><strong>Foundation Fieldbus HSE:</strong> utiliza Ethernet para conectar equipamentos e sistemas de controle, permitindo a comunicação em níveis mais altos da automação.</p><br>
+
+            <p><strong>AS-i:</strong> é uma rede voltada para sensores e atuadores. Sua função é facilitar a conexão desses dispositivos com o sistema de controle, utilizando uma instalação mais simples.</p><br>
+
+            <p><strong>IO-Link:</strong> permite a comunicação entre sensores, atuadores e um equipamento chamado mestre. Além dos dados de funcionamento, também transmite informações de configuração e diagnóstico.</p>
+        </article>
+
+        <article class="infoCard">
+            <span>04</span>
+            <h3>DeviceNet, EtherCAT e Modbus TCP</h3>
+
+            <p><strong>DeviceNet:</strong> utiliza a tecnologia CAN para conectar sensores, atuadores, motores e outros dispositivos ao controlador. É usado para facilitar a comunicação entre os equipamentos da máquina.</p><br>
+
+            <p><strong>EtherCAT:</strong> é uma rede baseada em Ethernet que permite uma comunicação muito rápida e sincronizada. É bastante utilizada em máquinas que precisam controlar movimentos com precisão, como robôs e sistemas de motores.</p><br>
+
+            <p><strong>Modbus TCP:</strong> é uma versão do Modbus que utiliza redes Ethernet e o protocolo TCP. Permite trocar informações entre CLPs, computadores, medidores e sistemas de supervisão.</p>
+        </article>
+
+        <article class="infoCard">
+            <span>05</span>
+            <h3>CANopen, MQTT e OPC UA</h3>
+
+            <p><strong>CANopen:</strong> utiliza a rede CAN para conectar e controlar dispositivos. É encontrado em máquinas, sistemas de movimentação e equipamentos que precisam trocar informações de controle.</p><br>
+
+            <p><strong>MQTT:</strong> é um protocolo leve de comunicação que permite enviar dados entre dispositivos e sistemas por meio de um intermediário chamado broker. É bastante utilizado em aplicações de Internet das Coisas (IoT), monitoramento e envio de informações para a nuvem.</p><br>
+
+            <p><strong>OPC UA:</strong> permite a comunicação entre equipamentos, CLPs e sistemas de supervisão, mesmo quando são de fabricantes diferentes. Também possui recursos de segurança e organização das informações.</p>
+        </article>
+
+        <article class="infoCard">
+            <span>06</span>
+            <h3>CC-Link</h3>
+
+            <p>O CC-Link é uma tecnologia de comunicação industrial utilizada para conectar controladores, sensores, atuadores e outros equipamentos. Permite que os dispositivos troquem informações durante o funcionamento de uma fábrica.</p><br>
+
+            <p>É utilizado principalmente em sistemas de automação de máquinas e linhas de produção. Também possui versões baseadas em Ethernet, como o CC-Link IE, que permitem uma comunicação com maior capacidade de transmissão de dados.</p>
+        </article>
+    </div>
+</section>
+
+        <section class="secaoConteudo2">
+            <div class="textoPagina">
+                <p class="subtitulo">APLICAÇÕES</p>
+                <h2>Onde as redes industriais são usadas?</h2>
+                <p>Esse tipo de rede pode ser encontrado em fábricas, usinas, estações de tratamento de água e linhas de produção.</p>
+                <p>Um exemplo é o funcionamento de um tanque: um sensor identifica o nível da água e envia essa informação para um CLP. O controlador recebe o dado e pode ligar ou desligar uma bomba automaticamente.</p>
+                <p>Assim, os equipamentos conseguem trabalhar juntos, tornando os processos mais organizados e facilitando o controle das atividades.</p>
+            </div>
+        </section>
+
+        <section class="faixaFinal">
+            <p class="subtitulo">CONCLUSÃO</p>
+            <h2>Dois tipos de redes, diferentes aplicações.</h2>
+        </section>
+    </main>
+
+    <footer>
+        <p>Giovana Zuffo &trade; &copy;</p>
+    </footer>
+</body>
+</html>
